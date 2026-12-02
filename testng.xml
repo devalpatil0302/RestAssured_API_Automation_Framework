@@ -1,0 +1,21 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="API Automation Test Suite">
+
+    <listeners>
+        <listener class-name="com.example.utils.ExtentTestListener"/>
+    </listeners>
+
+    <test name="REST API Tests">
+        <classes>
+            <class name="com.example.tests.GetApiTest"/>
+            <class name="com.example.tests.PostApiTest"/>
+            <class name="com.example.tests.PutApiTest"/>
+            <class name="com.example.tests.PatchApiTest"/>
+            <class name="com.example.tests.DeleteApiTest"/>
+            <class name="com.example.tests.NegativeApiTest"/>
+        </classes>
+    </test>
+
+</suite>
